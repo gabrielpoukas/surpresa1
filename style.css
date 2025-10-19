@@ -1,0 +1,94 @@
+/* Estilos BASE (MOBILE FIRST) */
+body {
+    /* Layout */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px; /* Adiciona padding para não colar nas bordas do celular */
+    box-sizing: border-box; /* Garante que o padding não aumente o tamanho total */
+
+    /* Tipografia e Fundo */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fce4ec; /* Rosa claro */
+    text-align: center;
+}
+
+h1 {
+    color: #880e4f;
+    font-size: 1.5em; /* Tamanho bom para celular */
+    margin-bottom: 40px;
+}
+
+/* Estilo do Botão (Mobile) */
+#botaoAmor {
+    /* Dimensões */
+    padding: 15px 30px; 
+    font-size: 1.2em; 
+    width: 90%; /* Ocupa a maior parte da largura da tela */
+    max-width: 300px; /* Limite para não ficar muito largo */
+
+    /* Visual */
+    color: white;
+    background-color: #e91e63; 
+    border: 3px solid #d81b60; 
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    margin-bottom: 30px;
+}
+
+#botaoAmor:hover {
+    background-color: #c2185b;
+    transform: translateY(-2px);
+}
+
+#botaoAmor:active {
+    transform: scale(0.95);
+}
+
+/* Estilo da Mensagem (Mobile) */
+#mensagem {
+    /* Tamanho e Fonte */
+    color: #d81b60;
+    font-size: 1.8em; /* Tamanho legível no celular */
+    font-family: 'cursive', Georgia, serif; 
+    font-weight: bold;
+    
+    /* Layout e Visual */
+    display: none; 
+    padding: 20px;
+    width: 90%;
+    max-width: 400px;
+    margin: 0 auto;
+    border-radius: 10px;
+    background-color: #ffffff;
+    border: 2px dashed #ff80ab;
+    box-shadow: 0 4px 10px rgba(233, 30, 99, 0.4);
+}
+
+
+/* MEDIA QUERY: AJUSTES para Telas Maiores (Tablet/Desktop) */
+@media screen and (min-width: 768px) {
+    
+    h1 {
+        font-size: 2.5em; /* Aumenta o tamanho do título no desktop */
+    }
+
+    /* Ajuste do Botão (Desktop) */
+    #botaoAmor {
+        padding: 20px 50px;
+        font-size: 1.5em; /* Aumenta o tamanho do texto do botão */
+        max-width: 400px;
+    }
+
+    /* Ajuste da Mensagem (Desktop) */
+    #mensagem {
+        font-size: 3em; /* Aumenta a mensagem para desktop */
+        padding: 40px;
+        max-width: 600px;
+    }
+}
